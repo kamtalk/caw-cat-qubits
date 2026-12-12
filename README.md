@@ -24,8 +24,8 @@ This repository provides standalone verification scripts for:
 |---|---|---|
 | `s1.py` | 1D Duffing–Kerr squeezed cat ($x_0=\pm 2.5, \sigma=0.8$); 3-grid Nodal-Flux convergence ($256^2, 512^2, 1024^2$); $\mathcal{V}_{\mathrm{neg}}$, $\min W$, and Mana | Centered $d\mathcal{V}_{\mathrm{neg}}/dt$ vs. Weyl-chord nodal divergence integral |
 | `s2.py` | 2-mode Bell-cat-like superposition under complete $\chi\hat{n}_1\hat{n}_2$ cross-Kerr on $64^4$ mesh (GPU/CuPy with CPU fallback) | Exact 2-mode Fock-space propagation ($N_{\mathrm{cut}}=28$ per mode) |
-| `s3.py` | 1D full $\hat{n}^2$ Kerr gate via Symplectic-Chord decomposition & 3-shear FFT rotations ($256^2$ mesh, $\mathcal{O}(\Delta t^2)$ convergence) | Exact 1-mode Fock-space propagation ($N_{\mathrm{cut}}=40$) |
-
+|`s3.py`  1D full $\hat{n}^2$ Kerr gate via Symplectic-Chord decomposition & 3-shear FFT rotations ($256^2$ mesh, $\mathcal{O}(\Delta t^2)$ convergence) | Exact 1-mode Fock-space propagation ($N_{\mathrm{cut}}=40$) |
+|'s4.py`| Non-Polynomial Josephson Cosine Benchmark ()
 ---
 
 ## Installation
