@@ -60,7 +60,8 @@ python s3.py
 - **`s1.py`**: Nodal-Flux discrepancy converges from `295.58%` ($256^2$) and `32.60%` ($512^2$) to `0.283%` ($1024^2$), with `Norm = 1.000000000000000`, `min(W) = -0.24060`, `V_neg = 0.299740`, and `Mana = 0.469679` at $t = 0.60$.
 - **`s2.py`**: On a $64^4$ mesh at $t = 0.50$, matches exact 2-mode Fock space with `Full 4D Rel. L2 Error = 5.649e-07`, `S_L = 0.488214` (exact Fock `0.488214`), `Norm = 1.000000000000000`, and `Purity = 1.000000000000` (~`19.7 s` on a Tesla T4 GPU).
 - **`s3.py`**: Demonstrates 2nd-order convergence (`Order = 2.00`) down to `Rel L2 Error = 2.757e-05` at $\Delta t = 0.005$ and `V_neg = 0.020996` (exact Fock `0.020993`), compared with `62.08%` error for a spatial-only quartic approximation.
-
+### Non-Polynomial Josephson Cosine Benchmark (`s4.py`)
+![Josephson Cosine Potential: CAW vs 3rd-Order Truncated Moyal](s4_josephson_flex_barrier.png)
 ---
 
 ## License
